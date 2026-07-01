@@ -1,0 +1,20 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Maven
+target/
+
+# Logs
+logs/
+*.log
+
+# Environment
+.env
+
+# React
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
